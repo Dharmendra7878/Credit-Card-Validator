@@ -1,0 +1,68 @@
+/* App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0a0f1f; /* dark background */
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-style {
+  width: 400px;
+  height: 250px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #1c1f4a, #253872); /* 🔵 New dark blue gradient */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 30px 25px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Gold chip using CSS */
+.card-chip {
+  width: 50px;
+  height: 35px;
+  background: linear-gradient(135deg, #c59d5f, #d4af37);
+  border-radius: 8px;
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  box-shadow: inset -2px -2px 5px rgba(0,0,0,0.3), inset 2px 2px 5px rgba(255,255,255,0.1);
+}
+
+.card-input {
+  margin-top: 50px;
+  text-align: center;
+}
+
+input[type="text"] {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #ffffffbb;
+  color: white;
+  font-size: 22px;
+  letter-spacing: 3px;
+  width: 100%;
+  text-align: center;
+  outline: none;
+  padding: 10px 0;
+}
+
+input[type="text"]::placeholder {
+  color: #cccccc;
+}
+
+span {
+  display: block;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ffd700;
+}
